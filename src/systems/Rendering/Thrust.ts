@@ -2,7 +2,7 @@ import { System } from "@ecs"
 import { Transform, CircleRender } from "@components"
 import { Particle } from "@entities"
 
-import { gameConfig, mapConfig } from "@configs"
+import { gameConfig} from "@configs"
 import { degreesToRadians, randomizeWithinRange, adjustAlpha } from "@utils/functions"
 
 export class Thrust extends System {
