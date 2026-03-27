@@ -18,8 +18,8 @@ export class RenderCollisions extends System {
                 const transform = entity.getComponent(Transform)!, 
                       collider = entity.getComponent(Collider)!
 
-                const position = getScaledPosition(transform.position),
-                      cameraPosition = getScaledPosition(cameraTransform.position)
+                getScaledPosition(cameraTransform.position);
+                const position = getScaledPosition(transform.position)
 
                 drawCircle({
                     position: worldToCanvasCoordinates(position, cameraTransform.position, gameConfig.window),

@@ -2,7 +2,6 @@ import { Scene } from '@core/Scene'
 import { 
     Spaceship,
     Camera,
-    Asteroid,
     Planet,
     Star,
     SolarSystem,

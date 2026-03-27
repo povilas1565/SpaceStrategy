@@ -1,4 +1,4 @@
-import { Entity, System } from '@ecs'
+import { System } from '@ecs'
 
 import { EntitiesManager } from '@utils/classes'
 import { IAwake, IUpdate } from '@utils/interfaces'

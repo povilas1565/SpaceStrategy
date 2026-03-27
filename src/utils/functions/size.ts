@@ -1,5 +1,3 @@
-import { mapConfig } from '@configs'
-
 export function getScaledSize(size: size): size {
 
     return {

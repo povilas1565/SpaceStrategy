@@ -6,9 +6,7 @@ import {
     Health,
     Controllable
 } from '@components'
-import { gameConfig, mapConfig } from '@configs'
 import { generateTriangleShape } from '@utils/functions'
-import { Vector } from 'sat'
 
 export class Spaceship extends Entity {
 
